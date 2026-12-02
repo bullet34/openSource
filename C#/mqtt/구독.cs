@@ -38,7 +38,7 @@ namespace 구독
 
             var options = new MqttClientOptionsBuilder()
             .WithTcpServer("localhost", 1883) // 외부 기기라면 내 PC의 IP 주소 입력 (예: "192.168.0.10")
-            //.WithCredentials("new_pass", "alskdjfh") // ⭐️ 설정한 아이디와 비밀번호 입력
+            //.WithCredentials("new_pass", "asd123") // ⭐️ 설정한 아이디와 비밀번호 입력
             .Build();
 
             await client.ConnectAsync(options);
