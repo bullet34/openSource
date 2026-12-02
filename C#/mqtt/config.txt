@@ -1,0 +1,7 @@
+- 암호생성
+cmd, C:\Program Files\mosquitto 이동
+mosquitto_passwd -c pwfile 아이디
+
+- conf 설정
+allow_anonymous false - false 아이디 암호사용
+allow_anonymous true - true 아이디 암호 미사용
