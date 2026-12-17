@@ -476,7 +476,7 @@ private void serialPort1_DataReceived(object sender, System.IO.Ports.SerialDataR
             }
             if(start > 0)
             {
-                receive_array.RemoveRange(start, end);
+                receive_array.RemoveRange(0, start);
             }
 
             if(start == 0 && end != -1)
